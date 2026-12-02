@@ -18,8 +18,8 @@ import pygame
 
 import webgl_bootstrap
 
-WIDTH = 990
-HEIGHT = 540
+WIDTH = 1280
+HEIGHT = 720
 
 def create_window() -> None:
     """Create a pygame window with an OpenGL context."""
