@@ -1,0 +1,21 @@
+[project]
+name = "pygbag-moderngl6-test"
+version = "0.1.0"
+description = "Minimal ModernGL 6 rendering test with Pygbag"
+readme = "README.md"
+authors = [
+    { name = "Hato1", email = "code@jacobrogers.nz" }
+]
+requires-python = "==3.14.*"
+dependencies = [
+    "moderngl>=6.0.1b3",
+    "pygame-ce>=2.5.8",
+    "pygbag>=0.9.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false

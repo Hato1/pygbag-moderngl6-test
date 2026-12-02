@@ -1,0 +1,71 @@
+version = 1
+revision = 5
+requires-python = "==3.14.*"
+
+[[package]]
+name = "moderngl"
+version = "6.0.1b3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/20/134cfaefbeab4a990a39c3ea8c0ce76c7eb87dfcf74280eaf8340b399168/moderngl-6.0.1b3.tar.gz", hash = "sha256:10a215a4e0a474828b0a28ebae33cfabef35a39888c1c3f723bd6deacabd0ee0", size = 86455, upload-time = "2026-12-01T11:25:37.406Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cb/ea/56dd2bcebb74ada84d4b4f15f2763f4fbc85ab2d60d6b0bec258ecfe7b2f/moderngl-6.0.1b3-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:e731af06e48536f062e0939f4a126049c55f217ae49cf720c1d3c77e6b8c1b7c", size = 85975, upload-time = "2026-12-01T11:26:34.639Z" },
+    { url = "https://files.pythonhosted.org/packages/02/67/4034b853e78606ebe53f25168ed8a391ffe1661aadc3627791c21646730a/moderngl-6.0.1b3-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:3d06bcc469c65f6964046df4566b58cb950323c1a43f8816b6d56c718e6b2923", size = 85072, upload-time = "2026-12-01T11:26:35.871Z" },
+    { url = "https://files.pythonhosted.org/packages/31/42/8f82d3d8d66a8586e63bcebead014c1ae819a8446c0409a621a62cf24ab2/moderngl-6.0.1b3-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a927ac71f0f637b91f219f8360fbf58aed2256cc69fd3fac7f54e9a7f6005952", size = 305692, upload-time = "2026-12-01T11:26:37.413Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/56/0ea23b86a58d8317321ed4cd16c446d9424af1e53d841de98fd95a5aab9f/moderngl-6.0.1b3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ddc0dc806565c7f75824e42cef91a7f59b210aacb7b31da08a4f22fdaa3c6415", size = 307070, upload-time = "2026-12-01T11:26:38.854Z" },
+    { url = "https://files.pythonhosted.org/packages/78/e7/cb63661808c7e29076f13c42c9275d04789bd7a5c1b31dbb91615adcc57f/moderngl-6.0.1b3-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:07db24431e4fd3a4a2f18e9f09f89af104206faa8db33988297b5dda59b9b1a4", size = 303591, upload-time = "2026-12-01T11:26:40.433Z" },
+    { url = "https://files.pythonhosted.org/packages/e1/35/5bebe79302a103ac9adb6835128d45abbef3e4353255a4f6906f2d7423e4/moderngl-6.0.1b3-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:715ac8864f71ecd17698892654e8e250678056213338579b9e1850f0c842f3ff", size = 302375, upload-time = "2026-12-01T11:26:42.219Z" },
+    { url = "https://files.pythonhosted.org/packages/09/81/e4a25c00542ee8402d3aaeaa4642d0fa7f6c9a8533a866e907f69dbaaede/moderngl-6.0.1b3-cp314-cp314-pyemscripten_2026_0_wasm32.whl", hash = "sha256:63d9b2070118f3265031c7b3e73741c3554a34946a6d3218413e00f265dba05b", size = 50434, upload-time = "2026-12-01T11:26:43.512Z" },
+    { url = "https://files.pythonhosted.org/packages/da/f6/4f8e62ba9c1a785827f5da7bf276a4d7b2ea139d3e0bc6bfac3290002d3f/moderngl-6.0.1b3-cp314-cp314-win32.whl", hash = "sha256:1260a325a1e5359b48ed62d22b12b16431d8a4b086defef1e5788fc3fded7bc6", size = 67424, upload-time = "2026-12-01T11:26:57.378Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/a6/85d1c6d50ba434b837e51c8bda56ad320d541d79f982f90ee1beb15f987e/moderngl-6.0.1b3-cp314-cp314-win_amd64.whl", hash = "sha256:03ab84e98ce866870d729bd61d6082db4725adf67fcb33f46604613a29888cda", size = 81203, upload-time = "2026-12-01T11:26:58.602Z" },
+    { url = "https://files.pythonhosted.org/packages/65/f5/26e4b466592db5b23bf4b7898d94f092b6bbb78894e8f3e41f685a599db6/moderngl-6.0.1b3-cp314-cp314-win_arm64.whl", hash = "sha256:52316f88ed2a055c8824dcb299944ecf1d12b3996b64d4f3108604f52844b6ec", size = 75503, upload-time = "2026-12-01T11:26:59.727Z" },
+    { url = "https://files.pythonhosted.org/packages/33/88/ea5648cac0f015c3ec12c31b3aa94753626adc12e8bc8d6494199b76ebf0/moderngl-6.0.1b3-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:0e57de7e15b91048d3a433193d262564ac5a968c6e0f275aa5a9c4784eeb4bf3", size = 89777, upload-time = "2026-12-01T11:26:44.989Z" },
+    { url = "https://files.pythonhosted.org/packages/e0/a1/361cb5a5830688cd62f790eb0597e4acffc4a77b2ef503404703415f8f9b/moderngl-6.0.1b3-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:a338ea5ba62ed48d9709e92e912bdf5053b18df2f9eedb7c411c2d4429101ee2", size = 88369, upload-time = "2026-12-01T11:26:46.417Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/66/701cb2e6b7182b19b7622b42959ca232d4b23003f35e55309ca56e9a6895/moderngl-6.0.1b3-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:fe9bac98472aa7eb7ae1a548b2dbe5ecadfb6532dda6ddefd8dece02aad5b686", size = 352974, upload-time = "2026-12-01T11:26:47.56Z" },
+    { url = "https://files.pythonhosted.org/packages/70/77/e97c9ba4ac1735b91351febafbe5e2b2ee89a247a15ab6149ac3dd3df948/moderngl-6.0.1b3-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:21e898a2960c620d4dad94156cba7b136b9289b2645508dc69311db29cc295b5", size = 350307, upload-time = "2026-12-01T11:26:49.394Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/f1/3f6df934ed68e90c152f1624c1d40bbf8f1ce3ca433f2f95fb5773ecee18/moderngl-6.0.1b3-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:d3a36e75def6ef46950fd2d36740c88e720f3311e641774a6f5aad912c67ef43", size = 350402, upload-time = "2026-12-01T11:26:50.823Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/a3/ab8d26ec080f4bfc4cf7dbff3287802f949bd7838d1046f32e545fa63de0/moderngl-6.0.1b3-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:3c1ca8b2aec71c4d819ce0a7a045ee338278f67de93425b910151fa8b717dd3f", size = 343310, upload-time = "2026-12-01T11:26:52.263Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/b4/22eeecd7d922ed1872203cab597aff867ffc93510ef981ac9e1b459187ba/moderngl-6.0.1b3-cp314-cp314t-win32.whl", hash = "sha256:53cb517372f412c9773a80461449ffc21293296f4ff13ac45afc223daa1e72a5", size = 70302, upload-time = "2026-12-01T11:26:53.786Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/5c/19c494b4a5d2e75f3780b15b0153be6d379f52f95e51e582d91167e5c5b4/moderngl-6.0.1b3-cp314-cp314t-win_amd64.whl", hash = "sha256:3744b289927f60790f604d0bfd6e5df15544af50ba70d66cff73ee73e1c13597", size = 84234, upload-time = "2026-12-01T11:26:55.021Z" },
+    { url = "https://files.pythonhosted.org/packages/f8/8a/ce430d958df9012d526ba61785c32eb7a2688f5b5768bff7b20ef61e39b6/moderngl-6.0.1b3-cp314-cp314t-win_arm64.whl", hash = "sha256:b58460958cda50161ed232459ce08c6be7b3431a6bfa0c02c7f927ece90aef31", size = 77552, upload-time = "2026-12-01T11:26:56.349Z" },
+]
+
+[[package]]
+name = "pygame-ce"
+version = "2.5.8"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/26/2d/0f942ec31d558a6a1f2fd0df9965ff0055f165ed5b8d36f6509b1f3768a2/pygame_ce-2.5.8.tar.gz", hash = "sha256:3c8e69088ead310037972c391306ea58e74d7296b35d1890067749235fd554ba", size = 5300831, upload-time = "2026-08-09T11:39:49.226Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4d/e6/8e83904cf4184223419345a78c905e7c1ace10228befd87eb497ba015c8c/pygame_ce-2.5.8-cp314-cp314-macosx_10_15_universal2.whl", hash = "sha256:7ec4efa6b57a194f5ad51b92211cc74b485320df951b0cc870235b2b889b9b6d", size = 16571019, upload-time = "2026-08-09T11:39:00.084Z" },
+    { url = "https://files.pythonhosted.org/packages/2e/f3/4f90a0b5e86635d741111084eaa4d4c65fcab2f461edb8c9efa502e4c630/pygame_ce-2.5.8-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:bb91d0bb0b5e2a4da61910d752769d4580cacffb4b7338cee57c932351c67e7b", size = 12051251, upload-time = "2026-08-09T11:39:02.561Z" },
+    { url = "https://files.pythonhosted.org/packages/99/7e/b0c4f5d43261e8707353ef40cf6620d46d42f43a502c236e93ce6ea82e7b/pygame_ce-2.5.8-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:68bd9c4ac42bb2549c034d56399404f16c87c56714db721ed975a759798a3d16", size = 12585932, upload-time = "2026-08-09T11:39:04.989Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/62/06f0ceb7f5a154e0071a4ce81a16de47b9f3b85034fa391686d489d15be5/pygame_ce-2.5.8-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:0027bd2255cbb39789d9c7ff95a5f040f56d1cfeb09504497447c0ee06169a24", size = 12147357, upload-time = "2026-08-09T11:39:07.433Z" },
+    { url = "https://files.pythonhosted.org/packages/05/57/14d6b40318af71cf20e4c750866795424e018f79c5a5cf3a9a74a8717c4c/pygame_ce-2.5.8-cp314-cp314-win32.whl", hash = "sha256:c5285d444e4b789ef95522bbd2b90433163ad2b89e0ae4891236fde88a027fbd", size = 9255121, upload-time = "2026-08-09T11:39:09.723Z" },
+    { url = "https://files.pythonhosted.org/packages/f1/31/92d32a9bf9b78e9ef10cec7224e2f00efc957757505822af8dc4225e9b41/pygame_ce-2.5.8-cp314-cp314-win_amd64.whl", hash = "sha256:b4c2e28c201240199356952e6bd0221969d2eb8a1a15c3454d77db209bad7891", size = 9833757, upload-time = "2026-08-09T11:39:11.989Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/26/4024483d4a3161ed8fb8d3f3f4957580af31d468e0c31df7e6038f45ccdc/pygame_ce-2.5.8-cp314-cp314-win_arm64.whl", hash = "sha256:b23034594412456504822d3088cf5f292f63bbe415eac29735340a59999e4116", size = 10410381, upload-time = "2026-08-09T11:39:14.417Z" },
+]
+
+[[package]]
+name = "pygbag"
+version = "0.9.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/9f/85/a71c709305451264abede261cbb58ad964c08fcda4717ebbe2be473962bc/pygbag-0.9.3.tar.gz", hash = "sha256:e1a4d8027ed22fc7e453abe0b4abb35a7bfb4c39fa7f1d1b2a6b1f3a92696349", size = 156287, upload-time = "2026-02-12T19:29:46.935Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/5d/5c/f0c741f4492bc4836625365e4b2e7edba034af0ff424201d49e62e65c67a/pygbag-0.9.3-py3-none-any.whl", hash = "sha256:ada203ff5a214f721029cb3b3741f641b032cde1ccaac60bc8dd9e641f3da3d5", size = 176071, upload-time = "2026-02-12T19:29:45.608Z" },
+]
+
+[[package]]
+name = "pygbag-moderngl6-test"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "moderngl" },
+    { name = "pygame-ce" },
+    { name = "pygbag" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "moderngl", specifier = ">=6.0.1b3" },
+    { name = "pygame-ce", specifier = ">=2.5.8" },
+    { name = "pygbag", specifier = ">=0.9.3" },
+]
