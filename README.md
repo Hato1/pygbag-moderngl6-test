@@ -2,7 +2,7 @@
 
 A Minimal ModernGL 6 rendering test. Switches between two scenes on keypress.
 
-<video src="demo.webm" controls width="100%"></video>
+[demo.webm](https://github.com/user-attachments/assets/2bb0c375-ac72-4bc7-a594-14c628b73154)
 
 
 Runs on the desktop with a normal pygame OpenGL window and in the browser
